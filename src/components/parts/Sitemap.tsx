@@ -34,7 +34,7 @@ export default function Sitemap() {
               <li>
                 <button
                   onClick={() => scrollto("portfolio")}
-                  className="text-gray-600 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-500 text-sm hover:translate-x-2 transform transition-all duration-300 inline-block"
+                  className="text-gray-600 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-500 text-sm transition-colors duration-300 inline-block"
                 >
                   → Projects
                 </button>
@@ -42,7 +42,7 @@ export default function Sitemap() {
               <li>
                 <button
                   onClick={() => scrollto("advantage")}
-                  className="text-gray-600 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-500 text-sm hover:translate-x-2 transform transition-all duration-300 inline-block"
+                  className="text-gray-600 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-500 text-sm transition-colors duration-300 inline-block"
                 >
                   → Skills
                 </button>
@@ -52,7 +52,7 @@ export default function Sitemap() {
                   href="https://github.com/pekeleku"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="text-gray-600 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-500 text-sm hover:translate-x-2 transform transition-all duration-300 inline-block"
+                  className="text-gray-600 dark:text-gray-400 hover:text-red-700 dark:hover:text-red-500 text-sm transition-colors duration-300 inline-block"
                 >
                   → GitHub
                 </a>
