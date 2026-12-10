@@ -35,13 +35,8 @@ export default function Header() {
       <div className="container">
         <div className="flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 group">
-            <div className="relative">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-r from-red-700 to-red-900 flex items-center justify-center font-bold text-white text-lg group-hover:scale-110 transition-transform duration-300">
-                W
-              </div>
-              <div className="absolute -inset-1 bg-gradient-to-r from-red-700 to-red-900 rounded-xl blur opacity-30 group-hover:opacity-50 transition-opacity duration-300"></div>
-            </div>
+          <Link href="/" className="w-10 h-10 rounded-xl bg-primary flex items-center justify-center font-bold text-white text-lg">
+            W
           </Link>
 
           {/* Desktop Navigation */}

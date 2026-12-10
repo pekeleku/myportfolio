@@ -8,7 +8,7 @@ const Arrow = ({ dir, onClick = () => {} }) => (
     type="button"
     aria-label={dir === "prev" ? "Previous slide" : "Next slide"}
     onClick={onClick}
-    className="slick-arrow flex items-center justify-center w-9 h-9 rounded-full bg-gray-100 dark:bg-white/10 text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-white/15 hover:bg-gray-200 dark:hover:bg-white/20 transition-colors cursor-pointer"
+    className="slick-arrow absolute top-1/2 z-10 flex -translate-y-1/2 items-center justify-center w-9 h-9 rounded-full bg-gray-100 dark:bg-white/10 text-gray-600 dark:text-gray-300 border border-gray-200 dark:border-white/15 hover:bg-gray-200 dark:hover:bg-white/20 transition-colors cursor-pointer"
     style={{ [dir === "prev" ? "left" : "right"]: -18 }}
   >
     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
