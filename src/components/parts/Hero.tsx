@@ -141,7 +141,7 @@ export default function Hero() {
               <div className="relative">
                 <div className="image-glow">
                   <img
-                    src="./img/profile.jpg"
+                    src="./img/profile.webp"
                     alt="Walter B.G Aluman"
                     className="w-full max-w-md h-auto rounded-3xl object-cover"
                   />
