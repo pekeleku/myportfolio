@@ -35,7 +35,7 @@ export default function Projects() {
       title: "Integrated Command Center (Backoffice)",
       description:
         "A dynamic and customizable dashboard built to monitor and manage operational data in real time through a flexible interface.",
-      image: "./img/projects/p6.png",
+      image: "./img/projects/p6.webp",
       contributions: [
         {
           title: "Custom Dashboard Builder",
@@ -50,15 +50,15 @@ export default function Projects() {
       ],
       screenshots: [
         {
-          src: "/img/projects/command-center-fields.png",
+          src: "/img/projects/command-center-fields.webp",
           caption: "Configuring field types and validation rules.",
         },
         {
-          src: "/img/projects/command-center-data.png",
+          src: "/img/projects/command-center-data.webp",
           caption: "Managing the records used as chart data.",
         },
         {
-          src: "/img/projects/command-center-chart-preview.png",
+          src: "/img/projects/command-center-chart-preview.webp",
           caption: "Previewing a chart before it appears on the dashboard.",
         },
       ],
@@ -69,7 +69,7 @@ export default function Projects() {
       title: "Integrated Command Center (Dashboard)",
       description:
         "An operations dashboard for monitoring public services, waste management, and social media activity. It also includes AI-powered camera monitoring with face recognition (FR) and license plate recognition (LPR).",
-      image: "./img/projects/p7.png",
+      image: "./img/projects/p7.webp",
       contributions: [
         {
           title: "Custom Dashboard Views",
@@ -84,23 +84,23 @@ export default function Projects() {
       ],
       screenshots: [
         {
-          src: "/img/projects/command-center-dashboard-gis.png",
+          src: "/img/projects/command-center-dashboard-gis.webp",
           caption: "Select an area on the GIS map to view its local data.",
         },
         {
-          src: "/img/projects/command-center-dashboard-charts.png",
+          src: "/img/projects/command-center-dashboard-charts.webp",
           caption: "Charts configured in the Backoffice for a dashboard submenu.",
         },
         {
-          src: "/img/projects/command-center-dashboard-details.png",
+          src: "/img/projects/command-center-dashboard-details.webp",
           caption: "Detailed records for the selected chart period.",
         },
         {
-          src: "/img/projects/command-center-social-analytics.png",
+          src: "/img/projects/command-center-social-analytics.webp",
           caption: "Social Media Analytics overview with a keyword cloud and volume charts.",
         },
         {
-          src: "/img/projects/command-center-social-comments.png",
+          src: "/img/projects/command-center-social-comments.webp",
           caption: "Paginated Facebook comment details for a selected date.",
         },
       ],
@@ -111,7 +111,7 @@ export default function Projects() {
       title: "Prodia",
       description:
         "An internal CMS for managing Prodia's mobile app content and supporting administrative operations.",
-      image: "./img/projects/p8.png",
+      image: "./img/projects/p8.webp",
       contributions: [
         {
           title: "Mobile Content Management",
@@ -128,10 +128,10 @@ export default function Projects() {
       featured: true,
     },
     {
-      title: "LMS Garuda Indonesia",
+      title: "LMS Garuda Indonesia – PSSI National Steward Certification",
       description:
-        "A learning management system where participants complete assigned modules and track their progress by topic.",
-      image: "./img/projects/p9.png",
+        "A learning management system for PSSI’s national football steward certification program. Candidates complete interactive modules in sequence, track progress by topic, and advance based on their scores across multiple quiz levels. Administrators manage certification through a dedicated backoffice.",
+      image: "./img/projects/p9.webp",
       contributions: [
         {
           title: "Interactive Learning & Progress Tracking",
@@ -141,23 +141,23 @@ export default function Projects() {
       ],
       screenshots: [
         {
-          src: "/img/projects/garuda-lms-interactive-lessons.png",
+          src: "/img/projects/garuda-lms-interactive-lessons.webp",
           caption: "Interactive lesson checklist showing completed and pending activities.",
         },
         {
-          src: "/img/projects/garuda-lms-quiz.png",
+          src: "/img/projects/garuda-lms-quiz.webp",
           caption: "A multiple-choice quiz showing feedback after answer submission.",
         },
         {
-          src: "/img/projects/garuda-lms-flip-cards.png",
+          src: "/img/projects/garuda-lms-flip-cards.webp",
           caption: "Interactive cards that learners flip to reveal lesson content.",
         },
         {
-          src: "/img/projects/garuda-lms-module-progress.png",
+          src: "/img/projects/garuda-lms-module-progress.webp",
           caption: "Module cards showing progress and completion status.",
         },
         {
-          src: "/img/projects/garuda-lms-topic-overview.png",
+          src: "/img/projects/garuda-lms-topic-overview.webp",
           caption: "Module overview with progress for each topic.",
         },
       ],
@@ -173,16 +173,16 @@ export default function Projects() {
     {
       title: "DNX (PT Dyno Nobel Indonesia)",
       description:
-        "Custom module derived from the VMS product, tailored for PT Dyno Nobel Indonesia with reliable data fetching.",
-      image: "./img/projects/p10.png",
+        "A visitor management system tailored to PT Dyno Nobel Indonesia. Visitors complete a series of dynamic registration forms and a safety induction as part of the check-in process.",
+      image: "./img/projects/p10.webp",
       tags: ["Next.js", "TailwindCSS", "Bootstrap", "TanStack Query"],
       featured: false,
     },
     {
       title: "UPK Bangka Belitung - Smart VMS & Surveillance",
       description:
-        "An enterprise backoffice integrating Visitor Management (VMS), Access Control (ACS), and AI-powered Surveillance (Face & License Plate Recognition) with real-time ZoneMinder CCTV streaming and local/public network routing.",
-      image: "./img/projects/p11.png",
+        "A visitor management system that integrates with the access control system (ACS) and vehicle gates using license plate recognition and RFID. The backoffice also supports AI-powered facial recognition and live ZoneMinder CCTV feeds over local and public networks.",
+      image: "./img/projects/p11.webp",
       tags: [
         "Next.js",
         "TanStack Query",
@@ -199,7 +199,7 @@ export default function Projects() {
       title: "Luxspace",
       description:
         "Premium furniture e-commerce platform with cart system and product catalog",
-      image: "./img/projects/p1.JPG",
+      image: "./img/projects/p1.webp",
       link: "https://luxspace-pwa-mu.vercel.app/",
       tags: ["React.js", "Express.js", "TailwindCSS"],
       featured: false,
@@ -208,7 +208,7 @@ export default function Projects() {
       title: "Lacaza Coffee",
       description:
         "Coffee ordering application with menu management and order tracking",
-      image: "./img/projects/p2.PNG",
+      image: "./img/projects/p2.webp",
       link: "https://lacazacoffe.vercel.app/",
       tags: ["React.js", "Express.js", "TailwindCSS"],
       featured: false,
@@ -216,7 +216,7 @@ export default function Projects() {
     {
       title: "Store Gaming",
       description: "Gaming store with product showcase and shopping features",
-      image: "./img/projects/p3.JPG",
+      image: "./img/projects/p3.webp",
       link: "https://stret.vercel.app/",
       tags: ["Next.js", "Express.js", "CSS Modules"],
       featured: false,
